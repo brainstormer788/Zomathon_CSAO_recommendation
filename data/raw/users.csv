@@ -1,0 +1,389 @@
+user_id,gender,age,occupation,monthly_income,pincode
+0,Female,20,Student,No Income,560001
+1,Female,24,Student,Below Rs.10000,560009
+2,Male,22,Student,Below Rs.10000,560017
+3,Female,22,Student,No Income,560019
+4,Male,22,Student,Below Rs.10000,560010
+5,Female,27,Employee,More than 50000,560103
+6,Male,22,Student,No Income,560009
+7,Female,24,Student,No Income,560042
+8,Female,23,Student,No Income,560001
+9,Female,23,Student,No Income,560048
+10,Female,22,Student,No Income,560010
+11,Male,23,Student,Below Rs.10000,560009
+12,Male,23,Student,No Income,560078
+13,Male,21,Student,No Income,560009
+14,Female,23,Self Employeed,10001 to 25000,560004
+15,Female,24,Student,No Income,560068
+16,Female,28,Employee,25001 to 50000,560038
+17,Female,23,Student,No Income,560008
+18,Male,25,Student,No Income,560078
+19,Female,21,Student,Below Rs.10000,560038
+20,Male,24,Student,No Income,560009
+21,Male,22,Student,No Income,560032
+22,Female,22,Student,No Income,560033
+23,Male,23,Student,No Income,560021
+24,Male,21,Student,Below Rs.10000,560085
+25,Male,25,Student,No Income,560008
+26,Female,22,Student,No Income,560050
+27,Male,22,Student,No Income,560098
+28,Female,23,Employee,10001 to 25000,560048
+29,Male,22,Student,Below Rs.10000,560003
+30,Female,22,Employee,10001 to 25000,560066
+31,Male,22,Student,No Income,560038
+32,Male,25,Employee,More than 50000,560034
+33,Female,22,Student,10001 to 25000,560010
+34,Female,22,Student,No Income,560102
+35,Male,25,Student,10001 to 25000,560085
+36,Male,25,Student,No Income,560009
+37,Female,32,House wife,No Income,560008
+38,Female,23,Student,No Income,560004
+39,Female,23,Student,No Income,560078
+40,Male,30,Self Employeed,More than 50000,560025
+41,Male,23,Student,No Income,560026
+42,Male,23,Student,No Income,560021
+43,Female,22,Student,No Income,560010
+44,Male,22,Student,No Income,560010
+45,Female,27,Self Employeed,10001 to 25000,560034
+46,Female,24,Student,No Income,560009
+47,Male,23,Student,No Income,560009
+48,Female,23,Student,No Income,560008
+49,Female,22,Student,10001 to 25000,560010
+50,Female,23,Student,No Income,560043
+51,Female,23,Student,No Income,560009
+52,Male,24,Student,No Income,560009
+53,Male,25,Student,No Income,560002
+54,Male,22,Student,No Income,560085
+55,Female,28,Student,No Income,560086
+56,Female,22,Student,No Income,560076
+57,Female,24,Student,No Income,560009
+58,Male,31,Employee,More than 50000,560102
+59,Male,25,Student,No Income,560086
+60,Male,23,Student,No Income,560078
+61,Male,22,Student,No Income,560076
+62,Male,23,Student,25001 to 50000,560096
+63,Male,23,Student,No Income,560029
+64,Female,23,Student,No Income,560003
+65,Male,25,Student,No Income,560046
+66,Male,24,Employee,10001 to 25000,560030
+67,Female,23,Student,No Income,560024
+68,Female,23,Student,No Income,560024
+69,Female,24,Employee,More than 50000,560004
+70,Male,22,Student,No Income,560020
+71,Female,24,Student,10001 to 25000,560028
+72,Female,25,Student,No Income,560001
+73,Male,23,Student,No Income,560076
+74,Male,26,Student,No Income,560003
+75,Female,24,Student,25001 to 50000,560064
+76,Male,26,Student,No Income,560036
+77,Male,21,Student,No Income,560009
+78,Female,22,Student,No Income,560009
+79,Male,24,Student,No Income,560011
+80,Male,24,Student,10001 to 25000,560061
+81,Female,23,Student,No Income,560009
+82,Male,23,Student,No Income,560029
+83,Male,22,Student,No Income,560004
+84,Male,23,Student,No Income,560009
+85,Female,24,Student,No Income,560038
+86,Male,24,Student,No Income,560011
+87,Male,25,Student,No Income,560009
+88,Male,25,Student,No Income,560009
+89,Male,28,Self Employeed,10001 to 25000,560022
+90,Female,27,Employee,25001 to 50000,560022
+91,Male,26,Self Employeed,10001 to 25000,560066
+92,Male,22,Student,No Income,560009
+93,Female,24,Student,No Income,560009
+94,Male,23,Student,No Income,560027
+95,Male,25,Student,No Income,560009
+96,Female,23,Student,No Income,560043
+97,Female,23,Student,No Income,560043
+98,Male,26,Employee,25001 to 50000,560007
+99,Female,32,House wife,No Income,560012
+100,Female,24,Student,10001 to 25000,560028
+101,Male,23,Student,No Income,560030
+102,Female,22,Employee,10001 to 25000,560066
+103,Female,24,Student,No Income,560004
+104,Male,26,Employee,25001 to 50000,560034
+105,Male,28,Employee,More than 50000,560066
+106,Male,26,Employee,More than 50000,560066
+107,Male,25,Student,No Income,560029
+108,Male,25,Employee,Below Rs.10000,560066
+109,Male,18,Student,No Income,560002
+110,Male,21,Student,No Income,560009
+111,Male,25,Student,No Income,560029
+112,Male,25,Student,Below Rs.10000,560021
+113,Female,23,Student,No Income,560043
+114,Male,23,Employee,10001 to 25000,560010
+115,Female,25,Employee,25001 to 50000,560017
+116,Female,31,House wife,No Income,560022
+117,Male,24,Self Employeed,More than 50000,560006
+118,Female,32,Employee,25001 to 50000,560034
+119,Male,25,Employee,25001 to 50000,560001
+120,Female,27,Self Employeed,More than 50000,560001
+121,Male,26,Self Employeed,25001 to 50000,560001
+122,Female,26,Self Employeed,25001 to 50000,560002
+123,Male,32,Employee,More than 50000,560002
+124,Male,24,Self Employeed,More than 50000,560002
+125,Female,27,Self Employeed,25001 to 50000,560002
+126,Male,23,Student,No Income,560009
+127,Male,25,Student,No Income,560009
+128,Male,23,Student,No Income,560009
+129,Female,23,Student,No Income,560024
+130,Male,28,Employee,More than 50000,560003
+131,Female,32,Employee,More than 50000,560003
+132,Male,23,Student,No Income,560003
+133,Male,19,Student,No Income,560003
+134,Female,19,Student,No Income,560047
+135,Female,27,Employee,25001 to 50000,560066
+136,Male,25,Self Employeed,25001 to 50000,560005
+137,Male,33,Employee,More than 50000,560005
+138,Female,26,Employee,More than 50000,560005
+139,Female,22,Student,Below Rs.10000,560029
+140,Male,23,Student,No Income,560064
+141,Female,22,Student,No Income,560096
+142,Male,25,Employee,25001 to 50000,560005
+143,Female,30,House wife,No Income,560005
+144,Male,24,Student,No Income,560006
+145,Male,25,Employee,10001 to 25000,560006
+146,Male,23,Student,More than 50000,560009
+147,Female,24,Student,No Income,560073
+148,Male,32,Employee,10001 to 25000,560038
+149,Male,22,Student,No Income,560020
+150,Male,23,Student,More than 50000,560009
+151,Female,23,Student,No Income,560024
+152,Male,20,Student,No Income,560007
+153,Male,21,Student,No Income,560007
+154,Female,24,Self Employeed,10001 to 25000,560007
+155,Female,23,Student,No Income,560024
+156,Male,25,Employee,25001 to 50000,560010
+157,Female,32,House wife,No Income,560010
+158,Male,27,Employee,More than 50000,560010
+159,Female,20,Student,No Income,560011
+160,Male,21,Student,No Income,560011
+161,Male,26,Employee,More than 50000,560011
+162,Male,25,Employee,10001 to 25000,560016
+163,Male,26,Employee,25001 to 50000,560012
+164,Female,26,Employee,25001 to 50000,560012
+165,Male,27,Employee,More than 50000,560013
+166,Female,27,Student,No Income,560013
+167,Female,24,Student,No Income,560051
+168,Male,25,Self Employeed,More than 50000,560015
+169,Male,20,Student,No Income,560015
+170,Male,22,Student,No Income,560015
+171,Female,26,Student,Below Rs.10000,560016
+172,Male,27,Employee,25001 to 50000,560016
+173,Female,25,Student,No Income,560017
+174,Male,24,Employee,Below Rs.10000,560017
+175,Female,23,Employee,10001 to 25000,560017
+176,Male,22,Student,No Income,560018
+177,Male,26,Self Employeed,More than 50000,560018
+178,Male,26,Employee,Below Rs.10000,560018
+179,Female,25,Self Employeed,25001 to 50000,560018
+180,Female,29,Employee,More than 50000,560018
+181,Male,23,Student,Below Rs.10000,560109
+182,Female,22,Employee,25001 to 50000,560066
+183,Male,22,Student,No Income,560020
+184,Female,32,House wife,No Income,560020
+185,Male,28,Employee,More than 50000,560021
+186,Male,22,Student,No Income,560009
+187,Male,25,Employee,10001 to 25000,560023
+188,Female,26,Employee,25001 to 50000,560023
+189,Male,31,Self Employeed,More than 50000,560024
+190,Male,24,Student,No Income,560024
+191,Male,24,Employee,25001 to 50000,560025
+192,Female,31,Employee,More than 50000,560025
+193,Male,26,Employee,25001 to 50000,560029
+194,Female,24,Self Employeed,More than 50000,560029
+195,Female,22,Student,No Income,560029
+196,Male,19,Student,No Income,560030
+197,Male,25,Employee,More than 50000,560030
+198,Female,23,House wife,No Income,560030
+199,Female,23,Student,No Income,560032
+200,Male,23,Student,No Income,560034
+201,Male,24,Student,No Income,560104
+202,Female,22,Employee,25001 to 50000,560076
+203,Male,26,Employee,More than 50000,560036
+204,Female,25,Student,No Income,560036
+205,Male,20,Student,No Income,560034
+206,Male,29,Employee,25001 to 50000,560034
+207,Female,23,Student,No Income,560009
+208,Male,25,Self Employeed,More than 50000,560038
+209,Female,29,Employee,25001 to 50000,560038
+210,Male,27,Self Employeed,25001 to 50000,560041
+211,Male,25,Self Employeed,10001 to 25000,560043
+212,Male,21,Student,No Income,560046
+213,Male,23,Student,No Income,560049
+214,Female,24,Employee,10001 to 25000,560011
+215,Male,32,Self Employeed,10001 to 25000,560008
+216,Male,28,Employee,25001 to 50000,560045
+217,Male,26,Employee,10001 to 25000,560041
+218,Female,31,House wife,No Income,560055
+219,Female,27,Self Employeed,25001 to 50000,560055
+220,Female,21,Student,No Income,560041
+221,Female,23,Student,No Income,560060
+222,Male,26,Employee,10001 to 25000,560060
+223,Male,32,Employee,More than 50000,560061
+224,Female,25,Student,No Income,560062
+225,Male,28,Self Employeed,10001 to 25000,560070
+226,Female,21,Student,No Income,560070
+227,Male,24,Student,No Income,560075
+228,Female,26,Self Employeed,10001 to 25000,560075
+229,Male,32,Employee,25001 to 50000,560075
+230,Male,29,Self Employeed,More than 50000,560076
+231,Male,21,Student,No Income,560038
+232,Female,24,Self Employeed,25001 to 50000,560080
+233,Male,26,Self Employeed,More than 50000,560080
+234,Male,25,Employee,More than 50000,560085
+235,Male,29,Employee,25001 to 50000,560092
+236,Male,22,Student,No Income,560096
+237,Male,24,Student,No Income,560027
+238,Male,27,Employee,25001 to 50000,560076
+239,Female,23,Student,No Income,560095
+240,Male,32,Employee,More than 50000,560095
+241,Female,22,Student,No Income,560095
+242,Male,28,Employee,25001 to 50000,560095
+243,Female,23,Student,No Income,560096
+244,Male,30,Self Employeed,More than 50000,560097
+245,Male,21,Student,No Income,560092
+246,Female,26,Employee,Below Rs.10000,560093
+247,Male,25,Self Employeed,More than 50000,560093
+248,Male,31,Employee,Below Rs.10000,560091
+249,Female,23,Employee,25001 to 50000,560100
+250,Female,29,Employee,25001 to 50000,560100
+251,Male,21,Student,No Income,560100
+252,Male,20,Student,No Income,560103
+253,Male,22,Employee,10001 to 25000,560103
+254,Female,30,House wife,No Income,560042
+255,Male,27,Self Employeed,More than 50000,560079
+256,Male,23,Student,No Income,560009
+257,Male,30,Self Employeed,25001 to 50000,560059
+258,Male,23,Student,No Income,560067
+259,Female,28,Employee,25001 to 50000,560067
+260,Male,30,Self Employeed,More than 50000,560067
+261,Female,24,Employee,25001 to 50000,560018
+262,Male,21,Student,No Income,560018
+263,Female,23,Employee,10001 to 25000,560020
+264,Male,25,Self Employeed,More than 50000,560043
+265,Female,24,Employee,25001 to 50000,560068
+266,Male,26,Employee,10001 to 25000,560068
+267,Female,25,Employee,25001 to 50000,560067
+268,Male,22,Student,25001 to 50000,560038
+269,Female,26,Employee,25001 to 50000,560038
+270,Male,23,Employee,10001 to 25000,560021
+271,Female,21,Employee,Below Rs.10000,560021
+272,Male,25,Self Employeed,25001 to 50000,560027
+273,Female,24,Employee,10001 to 25000,560027
+274,Male,22,Student,No Income,560014
+275,Female,23,Student,No Income,560024
+276,Male,24,Employee,More than 50000,560056
+277,Female,22,Student,No Income,560056
+278,Male,30,Employee,More than 50000,560072
+279,Female,23,Employee,10001 to 25000,560036
+280,Male,19,Student,No Income,560036
+281,Female,21,Student,No Income,560080
+282,Male,23,Student,No Income,560080
+283,Female,24,Employee,25001 to 50000,560068
+284,Female,26,Employee,10001 to 25000,560042
+285,Female,26,Student,No Income,560023
+286,Female,25,Student,10001 to 25000,560023
+287,Female,28,Employee,25001 to 50000,560023
+288,Female,25,Student,No Income,560014
+289,Female,20,Student,No Income,560014
+290,Female,27,Self Employeed,More than 50000,560014
+291,Female,25,Employee,25001 to 50000,560015
+292,Female,24,Student,No Income,560015
+293,Female,25,Employee,More than 50000,560009
+294,Female,25,Employee,25001 to 50000,560005
+295,Female,24,Student,Below Rs.10000,560015
+296,Male,24,Student,No Income,560015
+297,Male,22,Employee,10001 to 25000,560006
+298,Male,28,Employee,25001 to 50000,560006
+299,Female,25,Employee,More than 50000,560012
+300,Male,22,Student,Below Rs.10000,560017
+301,Female,22,Student,No Income,560019
+302,Male,22,Student,Below Rs.10000,560010
+303,Female,27,Employee,More than 50000,560103
+304,Male,22,Student,No Income,560009
+305,Female,24,Student,No Income,560042
+306,Female,23,Student,No Income,560001
+307,Female,23,Student,No Income,560048
+308,Female,22,Student,No Income,560010
+309,Male,23,Student,Below Rs.10000,560009
+310,Male,32,Employee,More than 50000,560061
+311,Female,25,Student,No Income,560062
+312,Male,28,Self Employeed,10001 to 25000,560070
+313,Female,21,Student,No Income,560070
+314,Male,24,Student,No Income,560075
+315,Female,26,Self Employeed,10001 to 25000,560075
+316,Male,32,Employee,25001 to 50000,560075
+317,Male,29,Self Employeed,More than 50000,560076
+318,Male,21,Student,No Income,560038
+319,Female,24,Self Employeed,25001 to 50000,560080
+320,Male,26,Self Employeed,More than 50000,560080
+321,Male,21,Employee,More than 50000,560085
+322,Male,29,Employee,25001 to 50000,560092
+323,Male,22,Student,No Income,560096
+324,Male,24,Student,No Income,560027
+325,Male,27,Employee,25001 to 50000,560076
+326,Female,23,Student,No Income,560095
+327,Male,32,Employee,More than 50000,560095
+328,Female,22,Student,No Income,560095
+329,Female,22,Employee,25001 to 50000,560076
+330,Male,26,Employee,More than 50000,560036
+331,Female,25,Student,No Income,560036
+332,Male,20,Student,No Income,560034
+333,Male,29,Employee,25001 to 50000,560034
+334,Female,23,Student,No Income,560009
+335,Male,25,Self Employeed,More than 50000,560038
+336,Female,29,Employee,25001 to 50000,560038
+337,Male,27,Self Employeed,25001 to 50000,560041
+338,Male,25,Self Employeed,10001 to 25000,560043
+339,Male,21,Student,No Income,560046
+340,Male,23,Student,No Income,560049
+341,Female,24,Employee,10001 to 25000,560011
+342,Male,22,Self Employeed,10001 to 25000,560008
+343,Male,28,Employee,25001 to 50000,560045
+344,Male,26,Employee,10001 to 25000,560041
+345,Female,22,Employee,25001 to 50000,560076
+346,Male,26,Employee,More than 50000,560036
+347,Female,25,Student,No Income,560036
+348,Male,20,Student,No Income,560034
+349,Male,29,Employee,25001 to 50000,560034
+350,Female,23,Student,No Income,560009
+351,Male,25,Self Employeed,More than 50000,560038
+352,Female,29,Employee,25001 to 50000,560038
+353,Male,27,Self Employeed,25001 to 50000,560041
+354,Male,25,Self Employeed,10001 to 25000,560043
+355,Male,21,Student,No Income,560046
+356,Male,24,Student,No Income,560075
+357,Female,26,Self Employeed,10001 to 25000,560075
+358,Male,32,Employee,25001 to 50000,560075
+359,Male,29,Self Employeed,More than 50000,560076
+360,Male,21,Student,No Income,560038
+361,Female,24,Self Employeed,25001 to 50000,560080
+362,Male,26,Self Employeed,More than 50000,560080
+363,Male,31,Employee,More than 50000,560085
+364,Male,29,Employee,25001 to 50000,560092
+365,Male,22,Student,No Income,560096
+366,Male,24,Student,No Income,560027
+367,Male,27,Employee,25001 to 50000,560076
+368,Female,23,Student,No Income,560095
+369,Male,30,Employee,More than 50000,560095
+370,Female,22,Student,No Income,560095
+371,Male,28,Employee,25001 to 50000,560095
+372,Female,23,Student,No Income,560096
+373,Male,30,Self Employeed,More than 50000,560097
+374,Male,21,Student,No Income,560092
+375,Female,26,Employee,Below Rs.10000,560093
+376,Male,25,Self Employeed,More than 50000,560093
+377,Male,31,Employee,Below Rs.10000,560091
+378,Female,23,Employee,25001 to 50000,560100
+379,Male,22,Student,Below Rs.10000,560010
+380,Female,27,Employee,More than 50000,560103
+381,Male,22,Student,No Income,560009
+382,Female,24,Student,No Income,560042
+383,Female,23,Student,No Income,560001
+384,Female,23,Student,No Income,560048
+385,Female,22,Student,No Income,560010
+386,Male,23,Student,Below Rs.10000,560009
+387,Male,23,Student,No Income,560078
